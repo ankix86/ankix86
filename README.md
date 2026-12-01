@@ -1,8 +1,8 @@
 # Ankit Suthar
 
-Software developer. I build tools that run on the machine in front of you: browser apps, local utilities, and editor plugins.
+I started my programming journey by creating Minecraft mods, where curiosity turned into a passion for building things with code. That passion led me into software development and video game development, where I built interactive experiences, tools, and applications. Today, I'm expanding beyond game development, applying my programming and engineering skills across different domains, including software design, AI integration, machine learning models, automation, and system development. 
 
-Open to junior and intermediate software roles.
+I enjoy exploring new technologies, solving complex problems, and turning ideas into practical solutions.
 
 ## Selected work
 
